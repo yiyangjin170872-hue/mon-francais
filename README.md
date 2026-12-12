@@ -1,3 +1,3 @@
 # Mon français
 
-Page privée, chiffrée. Encrypted personal study page.
+Page privée, chiffrée (AES-GCM). Encrypted personal study page — password required.
